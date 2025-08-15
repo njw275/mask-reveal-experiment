@@ -1,0 +1,47 @@
+:root {
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.appWrapper {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 50px 0;
+  max-width: 100%;
+  gap: 32px;
+}
+
+.linksWrapper {
+  /* position: fixed; */
+  bottom: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 24px;
+  text-align: right;
+  margin-left: auto;
+  font-size: 12px;
+}
+
+p,
+a {
+  color: white;
+  margin: 0;
+  padding: 0;
+}
